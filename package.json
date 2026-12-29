@@ -1,0 +1,19 @@
+{
+  "name": "@scorpicor/design-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Framework-independent Scorpicor design tokens and native UI foundations",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./styles/index.css",
+    "./styles.css": "./styles/index.css",
+    "./tokens.css": "./styles/tokens.css",
+    "./package.json": "./package.json"
+  },
+  "files": ["styles", "docs", "examples", "AGENTS.md", "CHANGELOG.md"],
+  "scripts": {
+    "test": "node --test tests/standards.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

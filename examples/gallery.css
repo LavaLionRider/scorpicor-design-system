@@ -1,0 +1,11 @@
+.gallery { max-width: 1200px; align-content: start; }
+.brand, .drawer-heading { display: flex; align-items: center; gap: 12px; }
+.drawer-heading { justify-content: space-between; margin-bottom: 24px; }
+.brand-mark { width: 44px; height: 44px; display: grid; place-items: center; flex: none; border: 1px solid var(--cyan); border-radius: 12px; color: var(--cyan); font-size: 1.35rem; font-weight: 800; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 16px; }
+.swatches small { display: block; }
+.swatch { height: 60px; border-radius: 10px; margin-bottom: 8px; border: 1px solid var(--line); }
+.navy { background: var(--navy); } .cyan { background: var(--cyan); } .blue { background: var(--accent-blue); }
+.ice { background: var(--paper); } .teal { background: var(--accent); }
+.field-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 16px; }
+[data-compact="true"] .sds-sidebar nav a { justify-content: center; }

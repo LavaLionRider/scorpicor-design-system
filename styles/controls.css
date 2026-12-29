@@ -1,0 +1,36 @@
+.sds-root :where(button, input, select, textarea) { font: inherit; }
+.sds-root :where(button, a[data-variant]) {
+  min-height: var(--sds-control-height); padding: 10px 16px; display: inline-flex;
+  align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--sds-control-border);
+  border-radius: var(--sds-control-radius); background: var(--surface); color: var(--ink);
+  font-size: .875rem; font-weight: 650; text-decoration: none; cursor: pointer; touch-action: manipulation;
+}
+.sds-root :where(button:not(:disabled):hover, a[data-variant]:hover) { background: var(--surface-raised); }
+.sds-root :where(button[data-variant="primary"], a[data-variant="primary"]) { background: var(--cyan); color: var(--on-accent); border-color: var(--cyan); }
+.sds-root :where(button[data-variant="primary"]:not(:disabled):hover, a[data-variant="primary"]:hover) { background: var(--action-hover); border-color: var(--action-hover); }
+.sds-root :where(button[data-variant="danger"]) { color: var(--sds-error); border-color: var(--sds-error-border); }
+.sds-root :where(button[data-variant="danger"]:not(:disabled):hover) { background: var(--sds-error-bg); }
+.sds-root :where(input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="search"], input[type="url"], input[type="tel"], input[type="number"], input[type="date"], input[type="datetime-local"], input[type="time"], select, textarea) {
+  min-width: 0; width: 100%; min-height: var(--sds-control-height); padding: 10px 12px;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--sds-control-border); border-radius: var(--sds-control-radius);
+}
+.sds-root :where(textarea) { min-height: 96px; resize: vertical; }
+.sds-root :where(input[readonly], textarea[readonly]) { background: var(--sds-readonly-bg); }
+.sds-root :where(button:disabled, input:disabled, select:disabled, textarea:disabled) {
+  background: var(--sds-disabled-bg); color: var(--sds-disabled-ink); border-color: var(--line); cursor: not-allowed;
+}
+.sds-root :where([aria-invalid="true"]) { border-color: var(--sds-error-border); }
+.sds-root :where(.sds-field) { display: grid; min-width: 0; gap: 8px; }
+.sds-root :where(label, legend) { font-weight: 650; font-size: .875rem; }
+.sds-root :where(.sds-choice) { display: flex; gap: 12px; align-items: center; min-height: 44px; cursor: pointer; }
+.sds-root :where(input[type="checkbox"], input[type="radio"]) { accent-color: var(--accent); width: 20px; height: 20px; flex: none; margin: 0; }
+.sds-root :where(fieldset) { min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; margin: 0; }
+.sds-root :where(.sds-error) { color: var(--sds-error); }
+.sds-root :where(.sds-status) { padding: 12px; border-radius: var(--sds-control-radius); background: var(--sds-tint); color: var(--ink); }
+.sds-root :where(.sds-status[data-state="error"]) { background: var(--sds-error-bg); color: var(--sds-error); }
+.sds-root :where(.sds-status[data-state="warning"]) { background: var(--sds-warning-bg); color: var(--sds-warning); }
+.sds-root :where(.sds-status[data-state="success"]) { background: var(--sds-success-bg); color: var(--sds-success); }
+.sds-root :where(summary) { cursor: pointer; min-height: 44px; padding-block: 12px; font-weight: 650; }
+.sds-root :where(.sds-spinner) { flex: none; width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: sds-spin .85s linear infinite; }
+@keyframes sds-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .sds-root :where(.sds-spinner) { animation: none; } }
