@@ -1,0 +1,13 @@
+.sds-root, .sds-root *, .sds-root *::before, .sds-root *::after { box-sizing: border-box; }
+.sds-root { line-height: 1.5; overflow-wrap: anywhere; }
+.sds-root:where(html) body { margin: 0; }
+.sds-root :where(h1, h2, h3, p) { margin: 0; }
+.sds-root :where(h1) { font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.2; letter-spacing: -.025em; }
+.sds-root :where(h2) { font-size: 1.125rem; line-height: 1.4; }
+.sds-root :where(h3) { font-size: 1rem; }
+.sds-root :where(a) { color: var(--accent); text-underline-offset: .18em; }
+.sds-root :where(small, .sds-muted) { color: var(--muted); font-size: .875rem; }
+.sds-root :where([hidden]) { display: none !important; }
+.sds-root :where(:focus-visible) { outline: 3px solid var(--sds-focus); outline-offset: 3px; }
+.sds-root .sds-skip { position: fixed; top: 8px; left: 8px; z-index: 10; clip-path: inset(50%); background: var(--surface); padding: 12px; border-radius: var(--sds-control-radius); }
+.sds-root .sds-skip:focus { clip-path: none; }

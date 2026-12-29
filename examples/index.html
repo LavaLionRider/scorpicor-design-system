@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" class="sds-root">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scorpicor Design System — Component gallery</title>
+  <link rel="stylesheet" href="../styles/index.css">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+<a href="#main" class="sds-skip">Skip to content</a>
+<header class="sds-mobile-bar" data-sds-theme="inverse">
+  <strong>Scorpicor Design System</strong>
+  <button type="button" id="menu" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false">Menu</button>
+</header>
+<div class="sds-shell" id="shell" data-compact="false">
+  <aside class="sds-sidebar" data-sds-theme="inverse">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">S</span><strong class="sds-nav-label">Scorpicor</strong></div>
+    <button type="button" id="toggle" aria-expanded="true" aria-label="Collapse navigation"><span aria-hidden="true">«</span><span class="sds-nav-label">Collapse</span></button>
+    <nav aria-label="Gallery navigation">
+      <a href="#palette"><span aria-hidden="true">◈</span><span class="sds-nav-label">Palette</span></a>
+      <a href="#controls"><span aria-hidden="true">▤</span><span class="sds-nav-label">Controls</span></a>
+      <a href="#feedback"><span aria-hidden="true">◇</span><span class="sds-nav-label">Feedback</span></a>
+    </nav>
+  </aside>
+  <main class="sds-main sds-stack gallery" id="main" tabindex="-1">
+    <header class="sds-stack">
+      <h1>Scorpicor Design System</h1>
+      <p class="sds-muted">Component gallery · v0.1.0 foundation</p>
+    </header>
+    <section class="sds-panel sds-stack" id="palette" tabindex="-1">
+      <h2>Brand palette</h2>
+      <div class="swatches">
+        <div><div class="swatch navy"></div><strong>Navy</strong><small>#030B18</small></div>
+        <div><div class="swatch cyan"></div><strong>Cyan</strong><small>#22E1ED</small></div>
+        <div><div class="swatch blue"></div><strong>Blue</strong><small>#0789FF</small></div>
+        <div><div class="swatch ice"></div><strong>Ice</strong><small>#EFF5FA</small></div>
+        <div><div class="swatch teal"></div><strong>Teal</strong><small>#006B80</small></div>
+      </div>
+    </section>
+    <section class="sds-panel sds-stack" id="controls" tabindex="-1">
+      <h2>Actions and fields</h2>
+      <div class="sds-actions">
+        <button type="button" data-variant="primary" id="save">Save example</button>
+        <a href="#feedback" data-variant="secondary">View feedback</a>
+        <button type="button" data-variant="danger" id="reset">Reset example</button>
+        <button type="button" disabled>Unavailable</button>
+      </div>
+      <form class="sds-stack" id="form">
+        <div class="field-grid">
+          <div class="sds-field"><label for="name">Display name</label><input id="name" name="name" type="text" value="Sample workspace" required></div>
+          <div class="sds-field"><label for="role">Role</label><select id="role" name="role"><option>Reviewer</option><option>Owner</option></select></div>
+          <div class="sds-field"><label for="identifier">Read-only identifier</label><input id="identifier" name="identifier" value="SDS-001" readonly></div>
+          <div class="sds-field"><label for="disabled">Disabled field</label><input id="disabled" name="disabled" value="Unavailable" disabled></div>
+          <div class="sds-field"><label for="email">Email example</label><input id="email" name="email" type="email" required value="invalid" aria-invalid="true" aria-describedby="email-error"><small id="email-error" class="sds-error">Enter a complete email address.</small></div>
+          <div class="sds-field"><label for="notes">Notes</label><textarea id="notes" name="notes" placeholder="Add a note…"></textarea></div>
+        </div>
+        <fieldset><legend>Preferences</legend><label class="sds-choice"><input type="checkbox" name="notify"> Notify me about changes</label><label class="sds-choice"><input type="radio" name="mode" value="light" checked> Prefer light workspace</label><label class="sds-choice"><input type="radio" name="mode" value="inverse"> Prefer inverse workspace</label></fieldset>
+      </form>
+    </section>
+    <section class="sds-panel sds-stack" id="feedback" tabindex="-1">
+      <h2>Feedback</h2>
+      <div role="status" class="sds-status" id="result">Ready to save a synthetic example.</div>
+      <p class="sds-status" data-state="success">Success: changes saved.</p>
+      <p class="sds-status" data-state="warning">Warning: review required.</p>
+      <p class="sds-status" data-state="error">Error: check the highlighted field.</p>
+      <details><summary>Additional records (2)</summary><p>Example record A</p><p>Example record B</p></details>
+    </section>
+  </main>
+</div>
+<dialog class="sds-drawer" data-sds-theme="inverse" id="drawer" aria-labelledby="drawer-title">
+  <div class="drawer-heading"><h2 id="drawer-title">Navigation</h2><button type="button" id="close">Close</button></div>
+  <nav aria-label="Mobile navigation"><a href="#palette">Palette</a><a href="#controls">Controls</a><a href="#feedback">Feedback</a></nav>
+</dialog>
+</body>
+</html>
